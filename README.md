@@ -1,141 +1,112 @@
-A complete collection of TCP, UDP, and Packet Capture (PCAP) networking programs implemented in C.
-This repository is designed for learners who want to understand how low-level network communication works with clean and practical examples.
+# 🌐 Implementation of Socket Programming
 
-🚀 Features
-✅ TCP Programming
+![Stars](https://img.shields.io/github/stars/CS-Prantik/Implementation-of-Socket-Programming?style=for-the-badge)
+![Forks](https://img.shields.io/github/forks/CS-Prantik/Implementation-of-Socket-Programming?style=for-the-badge)
+![Issues](https://img.shields.io/github/issues/CS-Prantik/Implementation-of-Socket-Programming?style=for-the-badge)
+![Language](https://img.shields.io/badge/Language-C-blue?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Windows-green?style=for-the-badge)
+![Type](https://img.shields.io/badge/Category-Networking-yellow?style=for-the-badge)
 
-TCP Server
+A clean and structured collection of **TCP**, **UDP**, and **PCAP** networking programs written in **C**.  
+This repository is designed for system programmers, students, and networking beginners who want to understand socket-level communication.
 
-TCP Client
+---
 
-Multi-client communication
+## 📁 Project Structure
 
-Calculator-based TCP server
-
-Simple chat application
-
-Select-based handling
-
-✅ UDP Programming
-
-UDP Server
-
-UDP Client
-
-Datagram messaging
-
-Broadcast examples
-
-✅ PCAP (Packet Capture)
-
-Capture live packets
-
-Apply filters
-
-Print headers (Ethernet, IP, TCP, UDP)
-
-Interface listing and selection
-
-📂 Project Structure
-Implementation-of-Socket-Programming/
+mplementation-of-Socket-Programming/
 │
 ├── TCP/
-│   ├── tcp_server.c
-│   ├── tcp_client.c
-│   ├── select_server.c
-│   ├── calc_server.c
-│   └── ...
+│ ├── tcp_server.c
+│ ├── tcp_client.c
+│ ├── calc_server.c
+│ ├── select_server.c
 │
 ├── UDP/
-│   ├── udp_server.c
-│   ├── udp_client.c
-│   └── ...
+│ ├── udp_server.c
+│ ├── udp_client.c
 │
 ├── pcap1/
-│   ├── pcap_capture.c
-│   ├── pcap_filter.c
-│   └── ...
-│
-└── README.md
+│ ├── pcap_capture.c
+│ ├── pcap_filter.c
 
-🛠️ Technologies Used
 
-C programming language
+---
 
-Socket API
+## 🚀 Features
 
-bind(), listen(), accept(), connect(), send(), recv()
+### 🔵 TCP (Transmission Control Protocol)
+- ✔️ Basic TCP client–server communication  
+- ✔️ Multi-client server using `select()`  
+- ✔️ Calculator server logic  
+- ✔️ Chat-like message handling  
 
-sendto(), recvfrom() for UDP
+### 🟢 UDP (User Datagram Protocol)
+- ✔️ Connectionless communication  
+- ✔️ Simple client–server examples  
+- ✔️ Lightweight datagram sending  
 
-libpcap for packet analysis
+### 🟣 PCAP (Packet Capture)
+- ✔️ Capture live packets  
+- ✔️ Read & decode headers  
+- ✔️ Apply filters using BPF  
+- ✔️ Print Ethernet / IP / TCP / UDP details  
 
-🧠 Concepts Covered
-🔹 Transport Layer
+---
 
-TCP (connection-oriented)
+## 🧠 Concepts Covered
 
-UDP (connectionless)
+- 🌍 Transport layer fundamentals  
+- 🔌 Sockets (`AF_INET`, `SOCK_STREAM`, `SOCK_DGRAM`)  
+- 📡 Data transfer (`send`, `recv`, `sendto`, `recvfrom`)  
+- 🌐 Connection setup and teardown  
+- 🔎 Packet sniffing using **libpcap**  
+- 🧵 Multiplexing with `select()`  
 
-🔹 System Calls
+---
 
-Creating sockets
+## 🛠️ How to Compile & Run
 
-Binding addresses
-
-Data transmission
-
-Multiplexing with select()
-
-🔹 Packet Sniffing
-
-Capturing raw packets
-
-Decoding headers
-
-Filtering packets (BPF)
-
-▶️ How to Run
-Compile TCP
+### 🟦 TCP Programs
 gcc tcp_server.c -o tcp_server
 gcc tcp_client.c -o tcp_client
 
-Run TCP
 ./tcp_server
 ./tcp_client
 
-Compile UDP
+
+### 🟩 UDP Programs
 gcc udp_server.c -o udp_server
 gcc udp_client.c -o udp_client
 
-Run UDP
 ./udp_server
 ./udp_client
 
-Compile PCAP
+
+### 🟪 PCAP Programs
 gcc pcap_capture.c -o pcap_capture -lpcap
+./pcap_capture
 
-📸 Example Output
-Server listening on port 8080...
-Client connected.
-Message received from client.
-Sending response...
 
-🎯 Purpose of This Repository
+---
 
-Make socket programming simple and beginner-friendly
+## 🎯 Purpose of This Repository
 
-Provide real working C programs
+- Learn networking concepts with hands-on examples  
+- Understand low-level socket communication  
+- Practice for OS/Networking labs  
+- Prepare for interviews involving C and networking  
 
-Help students preparing for OS, CN, or system programming labs
+---
 
-Give a practical understanding of networking concepts
+## 🤝 Contributing
 
-🤝 Contributing
+Pull requests are welcome.  
+New socket examples, fixes, or improvements are appreciated.
 
-Pull requests are welcome!
-You can contribute additional examples, bug fixes, or improved documentation.
+---
 
-⭐ Support
+## ⭐ Show Support
 
-If you found this helpful, consider giving the repository a star ⭐ on GitHub!
+If this project helped you, consider giving it a **STAR** ⭐ on GitHub.
+
