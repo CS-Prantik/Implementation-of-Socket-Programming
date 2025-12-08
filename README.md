@@ -17,18 +17,18 @@ This repository is designed for system programmers, students, and networking beg
 | 📁 Directory / File        | 📌 Description                           |
 |----------------------------|-------------------------------------------|
 | **TCP/**                   | TCP-based socket programs                 |
-| ├── tcp_server.c          | 🖥️  Basic TCP server implementation        |
-| ├── tcp_client.c          | 💬 TCP client implementation               |
-| ├── calc_server.c         | 🧮 Calculator server (TCP)                 |
-| └── select_server.c       | 🔀 Multi-client server using select()      |
+|   tcp_server.c          | 🖥️  Basic TCP server implementation        |
+|   tcp_client.c          | 💬 TCP client implementation               |
+|   calc_server.c         | 🧮 Calculator server (TCP)                 |
+|   select_server.c       | 🔀 Multi-client server using select()      |
 |                            |                                           |
 | **UDP/**                   | UDP-based socket programs                 |
-| ├── udp_server.c          | 📡 UDP server implementation               |
-| └── udp_client.c          | 📩 UDP client implementation               |
+|    udp_server.c          | 📡 UDP server implementation               |
+|    udp_client.c          | 📩 UDP client implementation               |
 |                            |                                           |
 | **pcap1/**                 | Packet capture (PCAP) programs            |
-| ├── pcap_capture.c        | 🎯 Capture and display packets             |
-| └── pcap_filter.c         | 🧪 Filter and parse packets (libpcap)      |
+|    pcap_capture.c        | 🎯 Capture and display packets             |
+|    pcap_filter.c         | 🧪 Filter and parse packets (libpcap)      |
 |                            |                                           |
 | **README.md**             | 📘 Project documentation                   |
 
